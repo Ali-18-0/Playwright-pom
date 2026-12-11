@@ -1,0 +1,14 @@
+{
+  "studentId": "FA23-BSCS-0084",
+  "url": "https://www.saucedemo.com",
+  "username": "standard_user",
+  "password": "secret_sauce",
+  "invalidpassword": "wrong_password",
+  "invaliderrormessage": "Username and password do not match",
+  "producttext": "Products",
+  "orderconfirmationtext": "Thank you for your order!",
+  "firstname": "John",
+  "lastname": "Smith",
+  "zipcode": "12345",
+  "orderNumber": "SauceCard #31337"
+}
